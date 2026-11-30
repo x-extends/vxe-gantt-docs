@@ -99,11 +99,27 @@
                 taskSplitConfig: {
                   enabled: true,
                   resize: true,
+                  autoHideCollapseButton: true,
                   showCollapseTableButton: true,
                   showCollapseTaskButton: true
                 },
                 taskBarSubviewConfig: {
                   // showOverview: false
+                },
+                taskBarMoveConfig: {
+                  isLimitByLink: true
+                },
+                taskBarResizeConfig: {
+                  minWidthSize: 0.5,
+                  isLimitByLink: true
+                },
+                taskBarMoveTooltipConfig: {
+                  enterable: true,
+                  enterDelay: 0
+                },
+                taskBarResizeTooltipConfig: {
+                  enterable: true,
+                  enterDelay: 0
                 }
               }
             })
