@@ -3,7 +3,7 @@ import { createRouter, createWebHashHistory, RouteRecordRaw } from 'vue-router'
 import { globalRouteConfig } from './global'
 import { cssVarRouteConfig } from './css-var'
 
-import { ganttRouteConfig } from './components/ganttnents/gantt'
+import { ganttRouteConfig } from './components/gantt'
 
 import RouteLayout from '@/components/RouteLayout.vue'
 import PageLayout from '@/components/PageLayout.vue'
