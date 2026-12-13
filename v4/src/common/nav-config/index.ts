@@ -1,12 +1,8 @@
-import XEUtils from 'xe-utils'
-import { NavVO, otherUrl } from './nav'
-import { ganttNavConfig } from './gantt'
+import { NavVO } from '@/common/nav'
 
-XEUtils.eachTree([ganttNavConfig], (item, index, items, path, parentItem, nodes) => {
-  if (nodes.length <= 1) {
-    item.isExpand = true
-  }
-})
+import { ganttNavConfig } from './components/gantt'
+
+ganttNavConfig.isExpand = true
 
 export const navConfigList: NavVO[] = [
   {

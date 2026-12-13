@@ -1,4 +1,4 @@
-import { NavVO } from './nav'
+import { NavVO } from '@/common/nav'
 
 export const ganttNavConfig: NavVO = {
   // Gantt 甘特图
